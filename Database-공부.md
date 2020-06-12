@@ -3,15 +3,15 @@ scheme - database - 파일
 entity - table - worksheet  
 field - column - column  
   
-그외 알아둬야할 용어  
+그외 알아둬야할 용어   
 primary key  
-foreign key
-index
-constraint
-auto increment
-nullable / not null
-DDL (Database Definition Language) - CREATE/ALTER/DROP
-DML (Database Management Language) - SELECT/INSERT/UPDATE/DELETE
+foreign key  
+index  
+constraint  
+auto increment  
+nullable / not null  
+DDL (Database Definition Language) - CREATE/ALTER/DROP  
+DML (Database Management Language) - SELECT/INSERT/UPDATE/DELETE  
 
 
  
