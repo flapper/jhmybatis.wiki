@@ -4,6 +4,7 @@ entity - table - worksheet
 field - column - column  
   
 그외 알아둬야할 용어   
+view  (table 과 유사한 것)  
 primary key  
 foreign key  
 index  
