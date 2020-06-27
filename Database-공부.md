@@ -1,7 +1,9 @@
-개념 - 실무 - 엑셀 (용어 비교)  
-scheme - database - 파일  
-entity - table - worksheet  
-field - column - column  
+
+|개념 |실무 |엑셀 (용어 비교)|  
+|--|--|--|
+|scheme | database | 파일 | 
+|entity | table | worksheet | 
+|field | column | column  |
   
 그외 알아둬야할 용어   
 view  (table 과 유사한 것)  
